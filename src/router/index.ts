@@ -1,6 +1,6 @@
 // ============================================================
 // 路由配置与加载遮罩守卫
-// 路由：/ 主页（HomePage）、/page2 画师页（Page2）
+// 路由：/ 主页（HomePage）、/page2 画师页（Page2）、/page3 无偿画廊（Page3）
 // 守卫流程：点击导航 → 遮罩盖住旧页 → 盖满后在遮罩下切换
 //           → 切换后计时揭开遮罩露出新页
 // ============================================================
@@ -8,6 +8,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomePage from '../components/HomePage.vue'
 import Page2 from '../components/Page2.vue'
+import Page3 from '../components/Page3.vue'
 // 共享加载状态：showLoading 盖罩、finishLoading 揭罩
 import { showLoading, finishLoading } from '../loading'
 
@@ -18,6 +19,7 @@ const router = createRouter({
   routes: [
     { path: '/', name: 'home', component: HomePage },
     { path: '/page2', name: 'page2', component: Page2 },
+    { path: '/page3', name: 'page3', component: Page3 },
   ],
   scrollBehavior(to) {
     // 锚点导航：滚到对应区块（behavior 省略 → 跟随 CSS 平滑滚动）

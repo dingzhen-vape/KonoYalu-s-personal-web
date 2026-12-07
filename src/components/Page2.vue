@@ -8,7 +8,7 @@
         <li><a href="#About">关于</a></li>
         <li><a href="#Works">作品</a></li>
         <li><a href="#Contacts">联系方式</a></li>
-        <li id="another"><router-link to="/">除此之外</router-link></li>
+        <li id="another"><router-link to="/page3">无偿画廊</router-link></li>
       </ul>
     </nav>
 
@@ -108,6 +108,9 @@ import Work1 from '../assets/imgs/MyArtWorks/稿件20260726165823-info.webp'
 import Work2 from '../assets/imgs/MyArtWorks/ralsei2.webp'
 import Work3 from '../assets/imgs/MyArtWorks/wowaa.webp'
 import Work4 from '../assets/imgs/MyArtWorks/QQQ.webp'
+import Work5 from '../assets/imgs/MyArtWorks/火烧云.webp'
+import Work6 from '../assets/imgs/MyArtWorks/无偿8.webp'
+import Work7 from '../assets/imgs/MyArtWorks/无偿9.webp'
 // 滚动进场动画（滚入视口时淡入 + 右移）
 import { initReveal } from '../reveal'
 // 图片预加载（进入页面即下载画作，避免滚动显示时卡顿）
@@ -119,7 +122,7 @@ export default {
   },
   mounted() {
     // 进入页面立即预加载全部画作（遮罩盖住期间完成下载）
-    preloadImages([Work1, Work2, Work3, Work4])
+    preloadImages([Work1, Work2, Work3, Work4, Work5, Work6, Work7])
     // 页面挂载后初始化滚动进场动画（路由切换重扫安全）
     this.$nextTick(() => initReveal(this.$el))
   },
@@ -154,6 +157,27 @@ export default {
           desc: '想画QQ,但是我的画风好像不太适合画QQ,这个姿势也是有参考的,这也是我第一次尝试用颜色将线稿盖掉',
           link: '#',
           tags: ['OC',"夏煜"],
+        },
+        {
+          title: '火烧云高饱和尝试',
+          icon: Work5,
+          desc: '很喜欢这种在夕阳下的高饱和色彩,就尝试画了一下,也找不到什么参考,只能凭印象去画',
+          link: '#',
+          tags: ["自设"],
+        },
+        {
+          title: '一张比较满意无偿',
+          icon: Work6,
+          desc: '再一次的尝试画了聚光灯的氛围插图,背景的线是为了显示镜头的畸变,突出透视,然后这次我尝试画出更多的灰面,结果是尾巴那边感觉还不错',
+          link: '#',
+          tags: ["无偿"],
+        },
+        {
+          title: '满意的场景插图',
+          icon: Work7,
+          desc: '这张图是为了练习一次简单的场景插图,整体使用淡蓝色的色调不会刺眼,然后构图使用了黄金螺旋曲线,使用仰视增加张力,电线杆暗示透视',
+          link: '#',
+          tags: ['无偿','场景'],
         },
       ],
       // ---------- 联系方式（点击卡片跳转外部链接） ----------
