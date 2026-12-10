@@ -59,6 +59,7 @@ import PixivIcon from '../assets/imgs/Pixiv.svg'
 import QQIcon from '../assets/imgs/qq.svg'
 import Work1 from '../assets/imgs/Gifted/黑白.webp'
 import Work2 from '../assets/imgs/Gifted/广灵星雪.webp'
+import Work3 from '../assets/imgs/Gifted/一只不爱画画的猫.webp'
 
 // 滚动进场动画（滚入视口时淡入 + 右移）
 import { initReveal } from '../reveal.ts'
@@ -91,6 +92,13 @@ export default {
           icon: Work2,
           desc: '感谢广灵星雪老师的赠图',
           link: 'https://space.bilibili.com/2020307202?spm_id_from=333.1387.follow.user_card.click',
+          tags: [],
+        },
+        {
+          title: '一只不爱画画的猫',
+          icon: Work3,
+          desc: '感谢一只不爱画画的猫老师的赠图',
+          link: 'https://space.bilibili.com/1716626170',
           tags: [],
         },
       ],
